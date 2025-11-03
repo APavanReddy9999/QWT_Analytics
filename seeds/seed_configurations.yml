@@ -1,0 +1,7 @@
+seeds:
+  - name: lookup_divisions                     
+    config:
+       schema: lookup_dev
+  - name: lookup_categories                   
+    config:
+       schema: lookup_dev       
