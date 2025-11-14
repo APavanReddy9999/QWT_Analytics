@@ -1,7 +1,7 @@
 {{
     config(
         materialized='incremental',
-        unique_key=['OrderID', 'LineNo']    )
+        unique_key=['Order_ID', 'Line_No']    )
 }}
 
 WITH order_dates AS (
