@@ -1,0 +1,16 @@
+version: 2
+ 
+exposures:
+  - name: "rpt_sales_by_customers_dates"
+    type: dashboard
+    maturity: high
+    url: "https://www.google.com"
+    description: provides customers orders by dates
+ 
+    depends_on:
+      - ref('fct_orders')
+      - ref('dim_customers')
+ 
+    owner:
+      name: PavanReddy
+      email: pavanreddy9999@gmail.com
